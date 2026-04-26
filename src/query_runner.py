@@ -65,7 +65,7 @@ from config import engine, DB_AVAILABLE, SQL_DIR, SCHEMA, logger
 
 class SQLQueryRunner:
     """
-    Executes SQL queries against the Supabase / PostgreSQL database.
+    Executes SQL queries against the Supabase / PostgreSQL database with error handling.
     Returns results as pandas DataFrames.
 
     All queries target the 'manufacturing' schema which contains:
